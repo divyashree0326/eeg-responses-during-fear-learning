@@ -1,4 +1,4 @@
-# The Predictive Brain: Exploring EEG Responses During Fear Learning
+# EEG Responses During Fear Learning
 
 *A small EEG data analysis project exploring how neural responses to threat-associated and safety-associated stimuli change across learning stages.*
 
@@ -29,6 +29,7 @@ The dataset was originally made available by Sperl and colleagues through Zenodo
 - Original dataset variables: 5,271
 - EEG measure: Event-related potential (ERP) mean amplitude
 - Selected time window: 468–820 ms
+- Electrode/region and component: As defined in the original dataset; these were not independently identified in this analysis.
 
 **Original dataset:** [Sperl et al. — Open Data and Materials](https://doi.org/10.5281/zenodo.4308063)
 
@@ -221,7 +222,7 @@ The findings should therefore be understood as patterns within this dataset rath
 The notebook can be run using Google Colab.
 
 1. Download or clone this repository.
-2. Open `Predictive_Brain.ipynb` in Google Colab.
+2. Open `EEG_Fear_Learning_Analysis.ipynb` in Google Colab.
 3. Run the installation cell.
 4. Upload the original SPSS dataset (`.sav`) when prompted.
 5. Run the remaining cells sequentially.
